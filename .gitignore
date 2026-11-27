@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 生成产物
+out/
+work/
+clips/
+tests/clips/
+
+# 本地绑定与凭据
+.libtv/
+.env
+*.key
+
+# 系统
+.DS_Store
+Thumbs.db
