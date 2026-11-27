@@ -1,4 +1,4 @@
-# viral-video-clone
+# viral-video
 
 爆款带货视频复刻 skill（LibTV 引擎）——给 AI Agent 用的「拆解 → 改写 → 逐镜生成 → 拼成片」流水线。
 
@@ -39,6 +39,8 @@
 把 `skills/viral-video-clone` 整个目录拷到你的 Agent skills 目录：
 
 ```bash
+git clone https://github.com/Carrier-rag/viral-video.git
+
 # WorkBuddy / Claude Code / Codex 等通用做法
 cp -r skills/viral-video-clone ~/.workbuddy/skills/      # WorkBuddy
 cp -r skills/viral-video-clone ~/.claude/skills/         # Claude Code
@@ -47,7 +49,7 @@ cp -r skills/viral-video-clone ~/.claude/skills/         # Claude Code
 或使用 skills CLI：
 
 ```bash
-npx skills add <your-name>/viral-video-clone --skill viral-video-clone
+npx skills add Carrier-rag/viral-video --skill viral-video-clone
 ```
 
 ## 快速开始
